@@ -1,0 +1,21 @@
+# Node
+node_modules/
+npm-debug.log*
+pnpm-lock.yaml
+pnpm-debug.log*
+yarn.lock
+
+# Env / secrets
+.env
+.env.*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build / coverage (not currently used but safe)
+dist/
+coverage/
+
